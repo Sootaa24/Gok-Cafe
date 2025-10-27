@@ -1,0 +1,11 @@
+@import "tailwindcss";
+@theme {
+  /* Colors */
+  --color-text-primary: #333333;
+  --color-text-secondary: #0767b3;
+
+  /* Font */
+  --font-sans: "Poppins", ui-sans-serif, system-ui, sans-serif;
+
+  /* Padding */
+}

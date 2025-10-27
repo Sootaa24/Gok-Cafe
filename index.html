@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="./src/output.css" />
+    <title>GOK Cafe</title>
+    <style>
+      .overlay {
+        position: absolute;
+        inset: 0;
+        background: #202020;
+        opacity: 50%;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- header -->
+    <header class="sticky top-0 z-50 bg-white shadow-md text-text-primary">
+      <div class="container mx-auto px-4 sm:px-6 md:px-8 lg:px-12 xl:px-24 py-3 md:py-4 flex justify-between items-center h-14 sm:h-16 md:h-18 lg:h-20 xl:h-[88px]">
+        <!-- Mobile: Hamburger Menu (chỉ hiện trên mobile) -->
+        <button class="md:hidden text-xl" onclick="toggleMobileMenu()" aria-label="Menu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+
+        <!-- Tablet/Desktop: Left Menu Navigation (ẩn trên mobile) -->
+        <div class="hidden md:flex space-x-4 lg:space-x-8 xl:space-x-12 text-sm lg:text-base">
+          <a href="#" class="font-semibold hover:text-gray-500">HOME</a>
+          <a href="#" class="hover:text-gray-500">VISIONS</a>
+          <a href="#" class="hover:text-gray-500">PRODUCTS</a>
+        </div>
+
+        <!-- logo (luôn ở giữa) -->
+        <div class="flex-shrink-0 absolute left-1/2 -translate-x-1/2 md:relative md:left-auto md:translate-x-0">
+          <img src="./img/logo.svg" alt="logo" class="h-8 sm:h-9 md:h-10 lg:h-11 xl:h-12" />
+        </div>
+
+        <!-- Mobile: Search Icon (chỉ hiện trên mobile) -->
+        <button class="md:hidden text-xl" aria-label="Search">
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </button>
+
+        <!-- Tablet/Desktop: Right Menu Navigation (ẩn trên mobile) -->
+        <div class="hidden md:flex space-x-4 lg:space-x-8 xl:space-x-12 items-center text-sm lg:text-base">
+          <a href="#" class="hover:text-gray-500">PARTNERS</a>
+          <a href="#" class="hover:text-gray-500">CONTACT</a>
+          <a href="#" class="hover:text-gray-500">BLOG</a>
+          <i class="fa-solid fa-magnifying-glass cursor-pointer hover:text-gray-500"></i>
+        </div>
+      </div>
+
+      <!-- Mobile Menu Dropdown (ẩn mặc định) -->
+      <div id="mobileMenu" class="hidden md:hidden bg-white border-t border-gray-200 shadow-lg">
+        <div class="container mx-auto px-4 py-4 flex flex-col space-y-3">
+          <a href="#" class="font-semibold hover:text-gray-500 py-2 border-b border-gray-100">HOME</a>
+          <a href="#" class="hover:text-gray-500 py-2 border-b border-gray-100">VISIONS</a>
+          <a href="#" class="hover:text-gray-500 py-2 border-b border-gray-100">PRODUCTS</a>
+          <a href="#" class="hover:text-gray-500 py-2 border-b border-gray-100">PARTNERS</a>
+          <a href="#" class="hover:text-gray-500 py-2 border-b border-gray-100">CONTACT</a>
+          <a href="#" class="hover:text-gray-500 py-2">BLOG</a>
+        </div>
+      </div>
+    </header>
+
+    <!-- banner -->
+    <section
+      style="background-image: url(./img/bg.png)"
+      class="flex flex-col items-start justify-center min-h-[960px] text-white relative bg-cover bg-center bg-no-repeat"
+    >
+      >
+      <div class="overlay"></div>
+      <div
+        class="container px-4 md:px-8 lg:px-16 xl:px-24 mx-auto relative z-10"
+      >
+        <h1 class="text-[64px] font-semibold mb-5 w-[1196px] relative z-10">
+          IT ALL BEGAN WITH A MODEST CONCEPT: CREATE
+          <span class="italic">AMAZING</span> THINGS
+        </h1>
+        <p class="text-2xl font-normal mb-5 max-w-[952px] relative z-10">
+          Our mission is to provide sustainably sourced, hand-picked quality
+          coffee. Great coffee is our passion and we want to share it with you.
+        </p>
+        <a
+          href="#"
+          class="font-semibold text-base border border-white px-4 py-2 mb-15 hover:bg-white hover:text-gray-800 inline-flex items-center gap-2 relative z-10"
+        >
+          Shop Now<i class="fa-solid fa-arrow-right"></i
+        ></a>
+        <a
+          href="#"
+          class="flex items-center gap-2 text-base text-white relative z-10"
+        >
+          <i class="fa-solid fa-computer-mouse"></i>
+          Scroll down for more
+        </a>
+      </div>
+    </section>
+
+    <!-- OUR DELICIOUS OFFER -->
+    <section class="py-16 px-4">
+      <div class="container px-4 md:px-8 lg:px-16 xl:px-24 mx-auto">
+        <!-- Header -->
+        <div class="text-center mb-12">
+          <p class="text-text-secondary text-xl font-normal mb-2">
+            EXPERIENCE OUR BEST
+          </p>
+          <h2 class="text-5xl font-semibold text-text-primary">
+            OUR DELICIOUS OFFER
+          </h2>
+        </div>
+
+        <!-- Product Cards -->
+        <div
+          class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 text-white"
+        >
+          <!-- Card 1 -->
+          <div class="relative h-[696px] overflow-hidden">
+            <img
+              src="./img/card1.png"
+              alt="Types of Coffee"
+              class="absolute inset-0 object-cover w-full h-full"
+            />
+            <div class="overlay"></div>
+            <div class="absolute bottom-0 left-0 right-0 p-6">
+              <p class="font-semibold text-xl mb-4">Types of Coffee</p>
+              <p class="font-normal text-base mb-4">
+                The four main types of coffee beans have distinct
+                characteristics that determine flavor, caffeine, and
+                cultivation.
+              </p>
+              <a
+                href="#"
+                class="font-semibold text-base border border-white px-4 py-2 rounded hover:bg-white hover:text-gray-800 inline-flex items-center gap-2 relative z-10"
+              >
+                View Products</i
+              ></a>
+            </div>
+          </div>
+          <!-- Card 2 -->
+          <div class="relative">
+            <img
+              src="./img/card2.png"
+              alt="Bubble Tea"
+              class="absolute inset-0 object-cover w-full h-full"
+            />
+            <div class="overlay"></div>
+            <div class="absolute bottom-0 left-0 right-0 p-6">
+              <p class="font-semibold text-xl mb-4">Bubble Tea</p>
+              <p class="font-normal text-base mb-4">
+                The beverage is typically served cold with a distinct, extra-wide straw that allows the drinker to easily sip and chew the boba pearls.
+              </p>
+              <a
+                href="#"
+                class="font-semibold text-base border border-white px-4 py-2 rounded hover:bg-white hover:text-gray-800 inline-flex items-center gap-2 relative z-10"
+              >
+                View Products</i
+              ></a>
+            </div>
+          </div>
+          <!-- Card 3 -->
+          <div class="relative">
+            <img
+              src="./img/card3.png"
+              alt="Sweet Doughs"
+              class="absolute inset-0 object-cover w-full h-full"
+            />
+            <div class="overlay"></div>
+            <div class="absolute bottom-0 left-0 right-0 p-6">
+              <p class="font-semibold text-xl mb-4">Sweet Doughs</p>
+              <p class="font-normal text-base mb-4">
+                Baked goods made from a dough rich in fat, such as butter or shortening, which gives it a characteristically flaky, crisp, or delicate texture
+              </p>
+              <a
+                href="#"
+                class="font-semibold text-base border border-white px-4 py-2 rounded hover:bg-white hover:text-gray-800 inline-flex items-center gap-2 relative z-10"
+              >
+                View Products</i
+              ></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- OUR COFFEE -->
+    <section class="py-16 px-4">
+      <div class="container px-4 md:px-8 lg:px-16 xl:px-24 mx-auto">
+        <!-- Header -->
+        <div class="text-center mb-12">
+          <p class="text-text-secondary text-xl font-normal mb-2">
+            TOP PICKS FOR YOU
+          </p>
+          <h2 class="text-5xl font-semibold text-text-primary">
+            OUR COFFEE
+          </h2>
+        </div>
+
+        <!-- Product Cards -->
+        <div
+          class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 justify-items-center text-text-primary mb-12"
+        >
+          <!-- Card 1 -->
+          <div>
+            <img
+              src="./img/card4.png"
+              alt="Colombia Dark Roast"
+              class=" object-cover w-full h-full max-w-[342px] max-h-[513px] mx-auto mb-4"
+            />
+            <div>
+              <p class="font-semibold text-xl mb-4 text-center">Colombia Dark Roast</p>
+              <p class="font-normal text-base text-center">
+                From 682.000 VNĐ
+              </p>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div>
+            <img
+              src="./img/card5.png"
+              alt="Colombia Dark Roast"
+              class=" object-cover w-full h-full max-w-[342px] max-h-[513px] mx-auto mb-4"
+            />
+            <div>
+              <p class="font-semibold text-xl mb-4 text-center">Swiss Water Decaf</p>
+              <p class="font-normal text-base text-center">
+                From 682.000 VNĐ
+              </p>
+             
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div>
+            <img
+              src="./img/card6.png"
+              alt="Colombia Dark Roast"
+              class=" object-cover w-full h-full max-w-[342px] max-h-[513px] mx-auto mb-4"
+            />
+            <div>
+              <p class="font-semibold text-xl mb-4 text-center">Holiday Blend</p>
+              <p class="font-normal text-base text-center">
+                From 682.000 VNĐ
+              </p>
+             
+            </div>
+          </div>
+
+          <!-- Card 4 -->
+         <div>
+            <img
+              src="./img/card7.png"
+              alt="Colombia Dark Roast"
+              class=" object-cover w-full h-full max-w-[342px] max-h-[513px] mx-auto mb-4"
+            />
+            <div>
+              <p class="font-semibold text-xl mb-4 text-center">House Blend</p>
+              <p class="font-normal text-base text-center">
+                From 682.000 VNĐ
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Button -->
+        <div class=" text-text-secondary text-center mb-12">
+          <a
+          href="#"
+          class="font-semibold text-base border border-text-secondary px-4 py-2 hover:bg-blue-500 hover:text-white inline-flex items-center "
+        >
+          Shop All Coffee
+        </a>
+        </div>
+
+        <!-- Natural Cold Brew Coffee -->
+         <div class="relative w-full h-[720px] ">
+
+          <!-- image -->
+          <div class="flex justify-center lg:justify-start">
+            <img src="./img/img1.png" alt="Natural Cold Brew Coffee" class="absolute inset-0 w-full h-full object-cover">
+          </div>
+
+          <!-- Content -->
+          <div class="absolute right-10 top-1/2 -translate-y-1/2 text-right max-w-[613px]">
+            <p class="text-[#7D7D7D] text-xl font-normal mb-2">MORE THAN JUST COLD COFFEE</p>
+            <h2 class="text-text-primary text-5xl font-semibold mb-4">Natural <span class="text-text-secondary italic">Cold Brew</span> Coffee</h2>
+            <p class="text-text-primary text-lg font-base mb-6">Refresh your mind with organic, sustainably-sourced cold brew coffee, delivered straight to your door.</p>
+            
+            <a
+            href="#"
+            class="font-semibold text-base text-text-secondary border border-text-secondary px-4 py-2 hover:bg-blue-500 hover:text-white inline-flex items-center "
+            >
+            Discover more
+            </a>
+          </div>
+         </div>
+
+      </div>
+    </section>
+
+    <!-- OUR TEA RANGE -->
+     <section>
+      <div>
+        <!-- Header -->
+        <div class="text-center mb-12">
+          <p class="text-text-secondary text-xl font-normal mb-2">
+            TOP PICKS FOR YOU
+          </p>
+          <h2 class="text-5xl font-semibold text-text-primary">
+            OUR COFFEE
+          </h2>
+        </div>
+      </div>
+     </section>
+    
+  </body>
+</html>
